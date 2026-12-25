@@ -24,8 +24,8 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "Calibrating",
-            "dist_hub": 175.0,
+            "status": "None",
+            "dist_hub": 200.0,
             "td1_data": {}
         },
         "lane2": {
@@ -52,7 +52,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "Loaded",
+            "status": "Calibrating",
             "dist_hub": 110.0,
             "td1_data": {}
         },
