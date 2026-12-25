@@ -93,7 +93,7 @@
             "buffer_status": "Advancing",
             "lane": 4,
             "map": "T0",
-            "load": false,
+            "load": true,
             "prep": false,
             "tool_loaded": false,
             "loaded_to_hub": false,
@@ -120,7 +120,7 @@
         "num_extruders": 1,
         "extruders": {
             "extruder": {
-                "lane_loaded": ""
+                "lane_loaded": null
             }
         },
         "bypass": {
