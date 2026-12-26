@@ -108,7 +108,7 @@
             "runout_lane": "lane3",
             "filament_status": "Prep",
             "filament_status_led": "#ffffff",
-            "status": "Ejecting",
+            "status": "None",
             "dist_hub": 170.0,
             "td1_data": {}
         }
