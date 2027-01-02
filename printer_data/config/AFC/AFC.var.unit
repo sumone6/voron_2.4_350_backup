@@ -103,7 +103,7 @@
             "empty_spool_weight": 190,
             "spool_id": null,
             "color": "",
-            "weight": 928.1599701287239,
+            "weight": 927.7100227063125,
             "extruder_temp": null,
             "runout_lane": "lane3",
             "filament_status": "In Tool",
